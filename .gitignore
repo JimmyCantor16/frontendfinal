@@ -31,3 +31,8 @@ testsprite_tests/
 # Claude Code
 .claude.json
 .claude/
+
+# Dependencias PHP instaladas por accidente en el front (no versionar)
+vendor/
+composer.json
+composer.lock
